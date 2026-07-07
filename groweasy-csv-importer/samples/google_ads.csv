@@ -1,0 +1,6 @@
+Campaign,Ad Group,Name,Email,Phone,Company,Location,Timestamp,Status,Comment
+Spring Sale,Real Estate,David Miller,david.m@example.com,555-111-2222,Miller Homes,Chicago IL,2026-06-16 09:00:00,Interested,Looking for 3BHK
+Spring Sale,Real Estate,Nina Patel,nina.p@example.com,555-333-4444,Patel Group,Austin TX,2026-06-16 10:30:00,New,
+Summer Launch,Commercial,Oscar Lee,oscar.lee@example.com,555-555-6666,Commercial Plus,Seattle WA,2026-06-15 14:00:00,Not Interested,Already have agent
+Summer Launch,Real Estate,Rita Gomes,rita.gomes@example.com,555-777-8888,Gomes Realty,Miami FL,2026-06-15 11:15:00,Qualified,Schedule site visit
+Brand,Apartments,Tom Hardy,tom.hardy@example.com,555-999-0000,Hardy Constructions,Denver CO,2026-06-14 16:45:00,Sale Done,Closed deal yesterday
