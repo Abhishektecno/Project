@@ -75,5 +75,5 @@ npm run dev
 1. Push this repo to GitHub
 2. Click the "Deploy with Vercel" button above
 3. Or run: `npx vercel --prod`
-4. App is live at `[https://groweasy-csv-importer.vercel.app](https://groweasy-importer-deploy.vercel.app/)`
+4. App is live at `https://groweasy-importer-deploy.vercel.app/`
 
